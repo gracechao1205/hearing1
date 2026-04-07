@@ -1,0 +1,169 @@
+================================================================================
+                    EMPLOYEE CHECK-IN SYSTEM
+                         START HERE
+================================================================================
+
+Welcome! This is your Employee Daily Check-In website. Follow the guide below
+to get started.
+
+================================================================================
+                          WHAT IS THIS?
+================================================================================
+
+This is a simple website where your employees check in every day. All records
+are saved automatically for government audits. No coding experience needed!
+
+Features:
+  ✓ Simple form (Name, Location, Notes)
+  ✓ Records saved to Google Sheets (free)
+  ✓ Password-protected admin dashboard
+  ✓ Filter and search records
+  ✓ Download as CSV for audits
+  ✓ Mobile-friendly (works on phones)
+
+================================================================================
+                      WHO SHOULD READ WHAT?
+================================================================================
+
+ADMINS (Setting up the system):
+  1. Read: QUICKSTART.md (5 minutes)
+     OR
+     Print: SETUP_CHECKLIST.txt (follow line by line)
+
+ADMINS (After setup - viewing records):
+  1. Read: README.md → "For Admins: How to View Records & Export"
+
+EMPLOYEES (Using the check-in form):
+  1. Read: README.md → "For Employees: How to Check In"
+
+DEVELOPERS (Modifying the system):
+  1. Read: INDEX.md (understand file structure)
+  2. Read: TEST.md (testing guide)
+
+================================================================================
+                        QUICK SETUP (5 MIN)
+================================================================================
+
+Step 1: Create Google Sheet
+  → Go to sheets.google.com
+  → Click "+ Blank"
+  → Copy Spreadsheet ID from URL
+
+Step 2: Add backend code
+  → Extensions → Apps Script
+  → Paste apps-script.gs code
+  → Fill in Spreadsheet ID + password
+  → Save & Deploy
+
+Step 3: Get Web App URL
+  → Deploy → New deployment → Web app
+  → Copy the URL shown
+
+Step 4: Update config.js
+  → Open config.js in text editor
+  → Paste Web App URL
+  → Paste password
+  → Save
+
+Step 5: Upload to GitHub (optional)
+  → github.com → New repository
+  → Upload all files
+  → Enable GitHub Pages
+  → Get your website URL
+
+Done! Share the website URL with employees.
+
+(For detailed instructions, see QUICKSTART.md or README.md)
+
+================================================================================
+                        FILE GUIDE (QUICK)
+================================================================================
+
+Documentation:
+  📖 README.md              ← Complete guide (read this first)
+  ⚡ QUICKSTART.md          ← Fast setup (5 minutes)
+  ✅ SETUP_CHECKLIST.txt    ← Printable checklist
+  🧪 TEST.md                ← Testing guide
+  📁 INDEX.md               ← File structure explanation
+
+Website Files:
+  index.html                ← Employee check-in form
+  admin.html                ← Admin dashboard
+  config.js                 ← Your settings (YOU EDIT THIS)
+  style.css                 ← Design/colors
+  checkin.js                ← Employee form logic
+  admin.js                  ← Admin dashboard logic
+
+Backend:
+  apps-script.gs            ← Google Apps Script code (YOU PASTE THIS)
+
+================================================================================
+                        NEXT STEPS
+================================================================================
+
+Choose one path:
+
+FAST SETUP (No details):
+  1. Print SETUP_CHECKLIST.txt
+  2. Follow each checkbox line by line
+  3. Done!
+
+DETAILED SETUP (Want to understand everything):
+  1. Open README.md
+  2. Read "For Company Admins: First-Time Setup"
+  3. Follow step by step
+  4. Done!
+
+NEED HELP?
+  → README.md → Troubleshooting section
+  → TEST.md → Testing guide
+  → INDEX.md → File structure explanation
+
+================================================================================
+                    MOST IMPORTANT FILES
+================================================================================
+
+For Setup:
+  1. QUICKSTART.md or SETUP_CHECKLIST.txt
+  2. apps-script.gs (copy/paste code)
+  3. config.js (fill in 2 values)
+
+For Employees:
+  1. Website URL (from Step 5)
+  2. No other reading needed!
+
+For Admins:
+  1. Website URL + /admin.html
+  2. Your password (from Step 2)
+  3. README.md → Admin section
+
+================================================================================
+                    DON'T FORGET!
+================================================================================
+
+Before sharing with employees:
+  ☐ Spreadsheet ID filled in apps-script.gs
+  ☐ Admin password filled in apps-script.gs
+  ☐ Web App URL in config.js
+  ☐ Password in config.js
+  ☐ Apps Script deployed (not just saved)
+  ☐ Website uploaded to GitHub (if using it)
+
+Test it:
+  ☐ Open employee form → fill it out → check Google Sheet
+  ☐ Open admin page → enter password → see records
+  ☐ Try CSV export
+
+Share with team:
+  ☐ Give employees the employee link
+  ☐ Keep the admin link + password for yourself
+
+================================================================================
+                    YOU'VE GOT THIS! 🚀
+================================================================================
+
+Questions? Everything is explained in README.md.
+
+Good luck! 
+
+================================================================================

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard – Check-In Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">👂</div>
+    <div>
+      <h1>Hearing Action</h1>
+      <div class="subtitle">Admin Dashboard</div>
+    </div>
+    <nav>
+      <a href="index.html">← Check-In</a>
+    </nav>
+  </header>
+
+  <!-- Password gate (shown until authenticated) -->
+  <div id="password-gate">
+    <h2>🔒 Admin Access</h2>
+    <p>Enter the admin password to view attendance records.</p>
+    <form id="password-form">
+      <input type="password" id="password-input" placeholder="Admin password" autocomplete="current-password" required>
+      <button type="submit" class="btn btn-primary">Unlock</button>
+      <div class="alert alert-error" id="auth-error" style="display:none;margin-top:.5rem;">
+        Incorrect password. Please try again.
+      </div>
+    </form>
+  </div>
+
+  <!-- Dashboard (shown after authentication) -->
+  <main class="wide" id="dashboard" style="display:none;">
+    <div class="card">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem;">
+        <div>
+          <div class="card-title">Attendance Records</div>
+          <div class="card-desc" style="margin-bottom:0;">All employee check-ins saved for audit.</div>
+        </div>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;">
+          <button class="btn btn-secondary" id="refresh-btn">↻ Refresh</button>
+          <button class="btn btn-green" id="export-btn">⬇ Export CSV</button>
+          <button class="btn btn-secondary" id="logout-btn">Log out</button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats" id="stats-bar" style="display:none;">
+        <div class="stat" id="stat-total">Total: —</div>
+        <div class="stat" id="stat-today">Today: —</div>
+        <div class="stat" id="stat-filtered">Showing: —</div>
+      </div>
+
+      <!-- Filters -->
+      <div class="toolbar">
+        <div class="form-group">
+          <label for="filter-from">From date</label>
+          <input type="date" id="filter-from">
+        </div>
+        <div class="form-group">
+          <label for="filter-to">To date</label>
+          <input type="date" id="filter-to">
+        </div>
+        <div class="form-group">
+          <label for="filter-name">Name</label>
+          <input type="text" id="filter-name" placeholder="Search by name…">
+        </div>
+        <button class="btn btn-secondary" id="clear-filter-btn" style="margin-bottom:0;">Clear</button>
+      </div>
+
+      <!-- Table -->
+      <div class="table-wrap">
+        <table id="records-table">
+          <thead>
+            <tr>
+              <th>Date &amp; Time</th>
+              <th>Name</th>
+              <th>Location</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody id="records-body">
+            <tr>
+              <td colspan="4" class="empty-state">Loading records…</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
